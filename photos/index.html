@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=2">
+<link rel="stylesheet" href="/assets/style.css?v=3">
 <script src="/assets/theme.js" defer></script>
 </head>
 <body>
@@ -37,160 +37,230 @@
     </button>
   </div>
 
-  <main id="content" style="gap: 0;">
+  <main id="content" class="photos" data-level="1" style="gap: 0;">
     <header class="paper-head">
       <p class="label">35mm film</p>
       <h1>Photos</h1>
     </header>
 
-    <section class="place" id="coast" aria-labelledby="coast-h">
-      <h2 class="label" id="coast-h">Tarragona to Peñíscola · 2026</h2>
+    <div class="ptools" hidden>
+      <p class="crumbs"><button type="button" class="crumb-all">All places</button><span class="crumb-sep" aria-hidden="true">/</span><span class="crumb-here"></span><span class="crumb-count">65 photos</span></p>
+      <div class="zoom"><span class="zoom-hint">Ctrl + scroll to zoom</span><button type="button" data-z="-1" aria-label="Zoom out">&minus;</button><button type="button" data-z="1" aria-label="Zoom in">+</button></div>
+    </div>
+
+    <section class="place" id="coast" data-place="coast" data-name="Tarragona to Peñíscola · 2026" aria-labelledby="coast-h">
+      <h2 class="label" id="coast-h"><a href="#coast">Tarragona to Peñíscola · 2026</a></h2>
       <div class="sheet">
-        <a href="/photos/espana_2026-9.jpg" data-w="1600" data-h="1071" data-cap="Tarragona, 2026"><img src="/photos/thumbs/espana_2026-9.jpg" alt="Photo taken in Tarragona, 2026" loading="lazy" decoding="async"></a>
-        <a href="/photos/espana_2026-13.jpg" data-w="1600" data-h="1071" data-cap="Tarragona, 2026"><img src="/photos/thumbs/espana_2026-13.jpg" alt="Photo taken in Tarragona, 2026" loading="lazy" decoding="async"></a>
-        <a href="/photos/espana_2026-17.jpg" data-w="1600" data-h="1071" data-cap="Embassament d&#x27;Ulldecona, 2026"><img src="/photos/thumbs/espana_2026-17.jpg" alt="Photo taken in Embassament d&#x27;Ulldecona, 2026" loading="lazy" decoding="async"></a>
-        <a href="/photos/espana_2026-24.jpg" data-w="1600" data-h="1071" data-cap="Morella castle, from outside the town, 2026"><img src="/photos/thumbs/espana_2026-24.jpg" alt="Photo taken in Morella castle, from outside the town, 2026" loading="lazy" decoding="async"></a>
-        <a href="/photos/espana_2026-26.jpg" data-w="1600" data-h="1071" data-cap="Peñíscola beach and castle, 2026"><img src="/photos/thumbs/espana_2026-26.jpg" alt="Photo taken in Peñíscola beach and castle, 2026" loading="lazy" decoding="async"></a>
+        <figure class="cell" id="ph-espana_2026-9" style="view-transition-name: p-espana-2026-9"><a href="/photos/espana_2026-9.jpg" data-full="/photos/espana_2026-9.jpg"><img src="/photos/thumbs/espana_2026-9.jpg" alt="Photo taken in Tarragona, 2026" loading="lazy" decoding="async"></a><figcaption>Tarragona, 2026</figcaption></figure>
+        <figure class="cell" id="ph-espana_2026-13" style="view-transition-name: p-espana-2026-13"><a href="/photos/espana_2026-13.jpg" data-full="/photos/espana_2026-13.jpg"><img src="/photos/thumbs/espana_2026-13.jpg" alt="Photo taken in Tarragona, 2026" loading="lazy" decoding="async"></a><figcaption>Tarragona, 2026</figcaption></figure>
+        <figure class="cell" id="ph-espana_2026-17" style="view-transition-name: p-espana-2026-17"><a href="/photos/espana_2026-17.jpg" data-full="/photos/espana_2026-17.jpg"><img src="/photos/thumbs/espana_2026-17.jpg" alt="Photo taken in Embassament d&#x27;Ulldecona, 2026" loading="lazy" decoding="async"></a><figcaption>Embassament d&#x27;Ulldecona, 2026</figcaption></figure>
+        <figure class="cell" id="ph-espana_2026-24" style="view-transition-name: p-espana-2026-24"><a href="/photos/espana_2026-24.jpg" data-full="/photos/espana_2026-24.jpg"><img src="/photos/thumbs/espana_2026-24.jpg" alt="Photo taken in Morella castle, from outside the town, 2026" loading="lazy" decoding="async"></a><figcaption>Morella castle, from outside the town, 2026</figcaption></figure>
+        <figure class="cell" id="ph-espana_2026-26" style="view-transition-name: p-espana-2026-26"><a href="/photos/espana_2026-26.jpg" data-full="/photos/espana_2026-26.jpg"><img src="/photos/thumbs/espana_2026-26.jpg" alt="Photo taken in Peñíscola beach and castle, 2026" loading="lazy" decoding="async"></a><figcaption>Peñíscola beach and castle, 2026</figcaption></figure>
       </div>
     </section>
 
-    <section class="place" id="madrid" aria-labelledby="madrid-h">
-      <h2 class="label" id="madrid-h">Madrid · 2026</h2>
+    <section class="place" id="madrid" data-place="madrid" data-name="Madrid · 2026" aria-labelledby="madrid-h">
+      <h2 class="label" id="madrid-h"><a href="#madrid">Madrid · 2026</a></h2>
       <div class="sheet">
-        <a href="/photos/madrid_2026-1.jpg" data-w="1600" data-h="1071" data-cap="Madrid, 2026"><img src="/photos/thumbs/madrid_2026-1.jpg" alt="Photo taken in Madrid, 2026" loading="lazy" decoding="async"></a>
-        <a href="/photos/madrid_2026-3.jpg" data-w="1600" data-h="1071" data-cap="Madrid, 2026"><img src="/photos/thumbs/madrid_2026-3.jpg" alt="Photo taken in Madrid, 2026" loading="lazy" decoding="async"></a>
-        <a href="/photos/madrid_2026-5.jpg" data-w="1600" data-h="1071" data-cap="Madrid, 2026"><img src="/photos/thumbs/madrid_2026-5.jpg" alt="Photo taken in Madrid, 2026" loading="lazy" decoding="async"></a>
-        <a href="/photos/madrid_2026-15.jpg" data-w="1600" data-h="1071" data-cap="Madrid, 2026"><img src="/photos/thumbs/madrid_2026-15.jpg" alt="Photo taken in Madrid, 2026" loading="lazy" decoding="async"></a>
-        <a href="/photos/madrid_2026-13.jpg" data-w="1071" data-h="1600" data-cap="Madrid, 2026"><img src="/photos/thumbs/madrid_2026-13.jpg" alt="Photo taken in Madrid, 2026" loading="lazy" decoding="async"></a>
-        <a href="/photos/madrid_2026-14.jpg" data-w="1071" data-h="1600" data-cap="Madrid, 2026"><img src="/photos/thumbs/madrid_2026-14.jpg" alt="Photo taken in Madrid, 2026" loading="lazy" decoding="async"></a>
-        <a href="/photos/madrid_2026-12.jpg" data-w="1071" data-h="1600" data-cap="Madrid, 2026"><img src="/photos/thumbs/madrid_2026-12.jpg" alt="Photo taken in Madrid, 2026" loading="lazy" decoding="async"></a>
-        <a href="/photos/madrid_2026-11.jpg" data-w="1600" data-h="1071" data-cap="Madrid, 2026"><img src="/photos/thumbs/madrid_2026-11.jpg" alt="Photo taken in Madrid, 2026" loading="lazy" decoding="async"></a>
-        <a href="/photos/madrid_2026-17.jpg" data-w="1600" data-h="1071" data-cap="Madrid, 2026"><img src="/photos/thumbs/madrid_2026-17.jpg" alt="Photo taken in Madrid, 2026" loading="lazy" decoding="async"></a>
-        <a href="/photos/madrid_2026-18.jpg" data-w="1600" data-h="1071" data-cap="Madrid, 2026"><img src="/photos/thumbs/madrid_2026-18.jpg" alt="Photo taken in Madrid, 2026" loading="lazy" decoding="async"></a>
+        <figure class="cell" id="ph-madrid_2026-1" style="view-transition-name: p-madrid-2026-1"><a href="/photos/madrid_2026-1.jpg" data-full="/photos/madrid_2026-1.jpg"><img src="/photos/thumbs/madrid_2026-1.jpg" alt="Photo taken in Madrid, 2026" loading="lazy" decoding="async"></a><figcaption>Madrid, 2026</figcaption></figure>
+        <figure class="cell" id="ph-madrid_2026-3" style="view-transition-name: p-madrid-2026-3"><a href="/photos/madrid_2026-3.jpg" data-full="/photos/madrid_2026-3.jpg"><img src="/photos/thumbs/madrid_2026-3.jpg" alt="Photo taken in Madrid, 2026" loading="lazy" decoding="async"></a><figcaption>Madrid, 2026</figcaption></figure>
+        <figure class="cell" id="ph-madrid_2026-5" style="view-transition-name: p-madrid-2026-5"><a href="/photos/madrid_2026-5.jpg" data-full="/photos/madrid_2026-5.jpg"><img src="/photos/thumbs/madrid_2026-5.jpg" alt="Photo taken in Madrid, 2026" loading="lazy" decoding="async"></a><figcaption>Madrid, 2026</figcaption></figure>
+        <figure class="cell" id="ph-madrid_2026-15" style="view-transition-name: p-madrid-2026-15"><a href="/photos/madrid_2026-15.jpg" data-full="/photos/madrid_2026-15.jpg"><img src="/photos/thumbs/madrid_2026-15.jpg" alt="Photo taken in Madrid, 2026" loading="lazy" decoding="async"></a><figcaption>Madrid, 2026</figcaption></figure>
+        <figure class="cell" id="ph-madrid_2026-13" style="view-transition-name: p-madrid-2026-13"><a href="/photos/madrid_2026-13.jpg" data-full="/photos/madrid_2026-13.jpg"><img src="/photos/thumbs/madrid_2026-13.jpg" alt="Photo taken in Madrid, 2026" loading="lazy" decoding="async"></a><figcaption>Madrid, 2026</figcaption></figure>
+        <figure class="cell" id="ph-madrid_2026-14" style="view-transition-name: p-madrid-2026-14"><a href="/photos/madrid_2026-14.jpg" data-full="/photos/madrid_2026-14.jpg"><img src="/photos/thumbs/madrid_2026-14.jpg" alt="Photo taken in Madrid, 2026" loading="lazy" decoding="async"></a><figcaption>Madrid, 2026</figcaption></figure>
+        <figure class="cell" id="ph-madrid_2026-12" style="view-transition-name: p-madrid-2026-12"><a href="/photos/madrid_2026-12.jpg" data-full="/photos/madrid_2026-12.jpg"><img src="/photos/thumbs/madrid_2026-12.jpg" alt="Photo taken in Madrid, 2026" loading="lazy" decoding="async"></a><figcaption>Madrid, 2026</figcaption></figure>
+        <figure class="cell" id="ph-madrid_2026-11" style="view-transition-name: p-madrid-2026-11"><a href="/photos/madrid_2026-11.jpg" data-full="/photos/madrid_2026-11.jpg"><img src="/photos/thumbs/madrid_2026-11.jpg" alt="Photo taken in Madrid, 2026" loading="lazy" decoding="async"></a><figcaption>Madrid, 2026</figcaption></figure>
+        <figure class="cell" id="ph-madrid_2026-17" style="view-transition-name: p-madrid-2026-17"><a href="/photos/madrid_2026-17.jpg" data-full="/photos/madrid_2026-17.jpg"><img src="/photos/thumbs/madrid_2026-17.jpg" alt="Photo taken in Madrid, 2026" loading="lazy" decoding="async"></a><figcaption>Madrid, 2026</figcaption></figure>
+        <figure class="cell" id="ph-madrid_2026-18" style="view-transition-name: p-madrid-2026-18"><a href="/photos/madrid_2026-18.jpg" data-full="/photos/madrid_2026-18.jpg"><img src="/photos/thumbs/madrid_2026-18.jpg" alt="Photo taken in Madrid, 2026" loading="lazy" decoding="async"></a><figcaption>Madrid, 2026</figcaption></figure>
       </div>
     </section>
 
-    <section class="place" id="london" aria-labelledby="london-h">
-      <h2 class="label" id="london-h">London · 2026</h2>
+    <section class="place" id="london" data-place="london" data-name="London · 2026" aria-labelledby="london-h">
+      <h2 class="label" id="london-h"><a href="#london">London · 2026</a></h2>
       <div class="sheet">
-        <a href="/photos/londres_2026-6.jpg" data-w="1071" data-h="1600" data-cap="London, 2026"><img src="/photos/thumbs/londres_2026-6.jpg" alt="Photo taken in London, 2026" loading="lazy" decoding="async"></a>
-        <a href="/photos/londres_2026-5.jpg" data-w="1600" data-h="1071" data-cap="London, 2026"><img src="/photos/thumbs/londres_2026-5.jpg" alt="Photo taken in London, 2026" loading="lazy" decoding="async"></a>
-        <a href="/photos/londres_2026-15.jpg" data-w="1600" data-h="1071" data-cap="London, 2026"><img src="/photos/thumbs/londres_2026-15.jpg" alt="Photo taken in London, 2026" loading="lazy" decoding="async"></a>
-        <a href="/photos/londres_2026-14.jpg" data-w="1071" data-h="1600" data-cap="London, 2026"><img src="/photos/thumbs/londres_2026-14.jpg" alt="Photo taken in London, 2026" loading="lazy" decoding="async"></a>
-        <a href="/photos/londres_2026-10.jpg" data-w="1600" data-h="1071" data-cap="London, 2026"><img src="/photos/thumbs/londres_2026-10.jpg" alt="Photo taken in London, 2026" loading="lazy" decoding="async"></a>
-        <a href="/photos/londres_2026-17.jpg" data-w="1600" data-h="1071" data-cap="London, 2026"><img src="/photos/thumbs/londres_2026-17.jpg" alt="Photo taken in London, 2026" loading="lazy" decoding="async"></a>
-        <a href="/photos/londres_2026-21.jpg" data-w="1600" data-h="1071" data-cap="London, 2026"><img src="/photos/thumbs/londres_2026-21.jpg" alt="Photo taken in London, 2026" loading="lazy" decoding="async"></a>
-        <a href="/photos/londres_2026-31.jpg" data-w="1600" data-h="1071" data-cap="London, 2026"><img src="/photos/thumbs/londres_2026-31.jpg" alt="Photo taken in London, 2026" loading="lazy" decoding="async"></a>
-        <a href="/photos/londres_2026-33.jpg" data-w="1600" data-h="1071" data-cap="London, 2026"><img src="/photos/thumbs/londres_2026-33.jpg" alt="Photo taken in London, 2026" loading="lazy" decoding="async"></a>
-        <a href="/photos/londres_2026-29.jpg" data-w="1600" data-h="1071" data-cap="London, 2026"><img src="/photos/thumbs/londres_2026-29.jpg" alt="Photo taken in London, 2026" loading="lazy" decoding="async"></a>
-        <a href="/photos/londres_2026-35.jpg" data-w="1600" data-h="1071" data-cap="London, 2026"><img src="/photos/thumbs/londres_2026-35.jpg" alt="Photo taken in London, 2026" loading="lazy" decoding="async"></a>
-        <a href="/photos/londres_2026-18.jpg" data-w="1600" data-h="1071" data-cap="London, 2026"><img src="/photos/thumbs/londres_2026-18.jpg" alt="Photo taken in London, 2026" loading="lazy" decoding="async"></a>
-        <a href="/photos/londres_2026-11.jpg" data-w="1600" data-h="1071" data-cap="London, 2026"><img src="/photos/thumbs/londres_2026-11.jpg" alt="Photo taken in London, 2026" loading="lazy" decoding="async"></a>
-        <a href="/photos/londres_2026-4.jpg" data-w="1600" data-h="1071" data-cap="London, 2026"><img src="/photos/thumbs/londres_2026-4.jpg" alt="Photo taken in London, 2026" loading="lazy" decoding="async"></a>
+        <figure class="cell" id="ph-londres_2026-6" style="view-transition-name: p-londres-2026-6"><a href="/photos/londres_2026-6.jpg" data-full="/photos/londres_2026-6.jpg"><img src="/photos/thumbs/londres_2026-6.jpg" alt="Photo taken in London, 2026" loading="lazy" decoding="async"></a><figcaption>London, 2026</figcaption></figure>
+        <figure class="cell" id="ph-londres_2026-5" style="view-transition-name: p-londres-2026-5"><a href="/photos/londres_2026-5.jpg" data-full="/photos/londres_2026-5.jpg"><img src="/photos/thumbs/londres_2026-5.jpg" alt="Photo taken in London, 2026" loading="lazy" decoding="async"></a><figcaption>London, 2026</figcaption></figure>
+        <figure class="cell" id="ph-londres_2026-15" style="view-transition-name: p-londres-2026-15"><a href="/photos/londres_2026-15.jpg" data-full="/photos/londres_2026-15.jpg"><img src="/photos/thumbs/londres_2026-15.jpg" alt="Photo taken in London, 2026" loading="lazy" decoding="async"></a><figcaption>London, 2026</figcaption></figure>
+        <figure class="cell" id="ph-londres_2026-14" style="view-transition-name: p-londres-2026-14"><a href="/photos/londres_2026-14.jpg" data-full="/photos/londres_2026-14.jpg"><img src="/photos/thumbs/londres_2026-14.jpg" alt="Photo taken in London, 2026" loading="lazy" decoding="async"></a><figcaption>London, 2026</figcaption></figure>
+        <figure class="cell" id="ph-londres_2026-10" style="view-transition-name: p-londres-2026-10"><a href="/photos/londres_2026-10.jpg" data-full="/photos/londres_2026-10.jpg"><img src="/photos/thumbs/londres_2026-10.jpg" alt="Photo taken in London, 2026" loading="lazy" decoding="async"></a><figcaption>London, 2026</figcaption></figure>
+        <figure class="cell" id="ph-londres_2026-17" style="view-transition-name: p-londres-2026-17"><a href="/photos/londres_2026-17.jpg" data-full="/photos/londres_2026-17.jpg"><img src="/photos/thumbs/londres_2026-17.jpg" alt="Photo taken in London, 2026" loading="lazy" decoding="async"></a><figcaption>London, 2026</figcaption></figure>
+        <figure class="cell" id="ph-londres_2026-21" style="view-transition-name: p-londres-2026-21"><a href="/photos/londres_2026-21.jpg" data-full="/photos/londres_2026-21.jpg"><img src="/photos/thumbs/londres_2026-21.jpg" alt="Photo taken in London, 2026" loading="lazy" decoding="async"></a><figcaption>London, 2026</figcaption></figure>
+        <figure class="cell" id="ph-londres_2026-31" style="view-transition-name: p-londres-2026-31"><a href="/photos/londres_2026-31.jpg" data-full="/photos/londres_2026-31.jpg"><img src="/photos/thumbs/londres_2026-31.jpg" alt="Photo taken in London, 2026" loading="lazy" decoding="async"></a><figcaption>London, 2026</figcaption></figure>
+        <figure class="cell" id="ph-londres_2026-33" style="view-transition-name: p-londres-2026-33"><a href="/photos/londres_2026-33.jpg" data-full="/photos/londres_2026-33.jpg"><img src="/photos/thumbs/londres_2026-33.jpg" alt="Photo taken in London, 2026" loading="lazy" decoding="async"></a><figcaption>London, 2026</figcaption></figure>
+        <figure class="cell" id="ph-londres_2026-29" style="view-transition-name: p-londres-2026-29"><a href="/photos/londres_2026-29.jpg" data-full="/photos/londres_2026-29.jpg"><img src="/photos/thumbs/londres_2026-29.jpg" alt="Photo taken in London, 2026" loading="lazy" decoding="async"></a><figcaption>London, 2026</figcaption></figure>
+        <figure class="cell" id="ph-londres_2026-35" style="view-transition-name: p-londres-2026-35"><a href="/photos/londres_2026-35.jpg" data-full="/photos/londres_2026-35.jpg"><img src="/photos/thumbs/londres_2026-35.jpg" alt="Photo taken in London, 2026" loading="lazy" decoding="async"></a><figcaption>London, 2026</figcaption></figure>
+        <figure class="cell" id="ph-londres_2026-18" style="view-transition-name: p-londres-2026-18"><a href="/photos/londres_2026-18.jpg" data-full="/photos/londres_2026-18.jpg"><img src="/photos/thumbs/londres_2026-18.jpg" alt="Photo taken in London, 2026" loading="lazy" decoding="async"></a><figcaption>London, 2026</figcaption></figure>
+        <figure class="cell" id="ph-londres_2026-11" style="view-transition-name: p-londres-2026-11"><a href="/photos/londres_2026-11.jpg" data-full="/photos/londres_2026-11.jpg"><img src="/photos/thumbs/londres_2026-11.jpg" alt="Photo taken in London, 2026" loading="lazy" decoding="async"></a><figcaption>London, 2026</figcaption></figure>
+        <figure class="cell" id="ph-londres_2026-4" style="view-transition-name: p-londres-2026-4"><a href="/photos/londres_2026-4.jpg" data-full="/photos/londres_2026-4.jpg"><img src="/photos/thumbs/londres_2026-4.jpg" alt="Photo taken in London, 2026" loading="lazy" decoding="async"></a><figcaption>London, 2026</figcaption></figure>
       </div>
     </section>
 
-    <section class="place" id="porto" aria-labelledby="porto-h">
-      <h2 class="label" id="porto-h">Porto · 2026</h2>
+    <section class="place" id="porto" data-place="porto" data-name="Porto · 2026" aria-labelledby="porto-h">
+      <h2 class="label" id="porto-h"><a href="#porto">Porto · 2026</a></h2>
       <div class="sheet">
-        <a href="/photos/porto_2026-1.jpg" data-w="1600" data-h="1071" data-cap="Porto, 2026"><img src="/photos/thumbs/porto_2026-1.jpg" alt="Photo taken in Porto, 2026" loading="lazy" decoding="async"></a>
-        <a href="/photos/porto_2026-3.jpg" data-w="1600" data-h="1071" data-cap="Porto, 2026"><img src="/photos/thumbs/porto_2026-3.jpg" alt="Photo taken in Porto, 2026" loading="lazy" decoding="async"></a>
-        <a href="/photos/porto_2026-5.jpg" data-w="1600" data-h="1071" data-cap="Porto, 2026"><img src="/photos/thumbs/porto_2026-5.jpg" alt="Photo taken in Porto, 2026" loading="lazy" decoding="async"></a>
-        <a href="/photos/porto_2026-16.jpg" data-w="1600" data-h="1071" data-cap="Porto, 2026"><img src="/photos/thumbs/porto_2026-16.jpg" alt="Photo taken in Porto, 2026" loading="lazy" decoding="async"></a>
-        <a href="/photos/porto_2026-14.jpg" data-w="1600" data-h="1071" data-cap="Porto, 2026"><img src="/photos/thumbs/porto_2026-14.jpg" alt="Photo taken in Porto, 2026" loading="lazy" decoding="async"></a>
-        <a href="/photos/porto_2026-12.jpg" data-w="1600" data-h="1071" data-cap="Porto, 2026"><img src="/photos/thumbs/porto_2026-12.jpg" alt="Photo taken in Porto, 2026" loading="lazy" decoding="async"></a>
-        <a href="/photos/porto_2026-11.jpg" data-w="1600" data-h="1071" data-cap="Porto, 2026"><img src="/photos/thumbs/porto_2026-11.jpg" alt="Photo taken in Porto, 2026" loading="lazy" decoding="async"></a>
-        <a href="/photos/porto_2026-25.jpg" data-w="1600" data-h="1071" data-cap="Porto, 2026"><img src="/photos/thumbs/porto_2026-25.jpg" alt="Photo taken in Porto, 2026" loading="lazy" decoding="async"></a>
-        <a href="/photos/porto_2026-26.jpg" data-w="1600" data-h="1071" data-cap="Porto, 2026"><img src="/photos/thumbs/porto_2026-26.jpg" alt="Photo taken in Porto, 2026" loading="lazy" decoding="async"></a>
-        <a href="/photos/porto_2026-28.jpg" data-w="1600" data-h="1071" data-cap="Porto, 2026"><img src="/photos/thumbs/porto_2026-28.jpg" alt="Photo taken in Porto, 2026" loading="lazy" decoding="async"></a>
-        <a href="/photos/porto_2026-32.jpg" data-w="1071" data-h="1600" data-cap="Porto, 2026"><img src="/photos/thumbs/porto_2026-32.jpg" alt="Photo taken in Porto, 2026" loading="lazy" decoding="async"></a>
-        <a href="/photos/porto_2026-30.jpg" data-w="1071" data-h="1600" data-cap="Porto, 2026"><img src="/photos/thumbs/porto_2026-30.jpg" alt="Photo taken in Porto, 2026" loading="lazy" decoding="async"></a>
+        <figure class="cell" id="ph-porto_2026-1" style="view-transition-name: p-porto-2026-1"><a href="/photos/porto_2026-1.jpg" data-full="/photos/porto_2026-1.jpg"><img src="/photos/thumbs/porto_2026-1.jpg" alt="Photo taken in Porto, 2026" loading="lazy" decoding="async"></a><figcaption>Porto, 2026</figcaption></figure>
+        <figure class="cell" id="ph-porto_2026-3" style="view-transition-name: p-porto-2026-3"><a href="/photos/porto_2026-3.jpg" data-full="/photos/porto_2026-3.jpg"><img src="/photos/thumbs/porto_2026-3.jpg" alt="Photo taken in Porto, 2026" loading="lazy" decoding="async"></a><figcaption>Porto, 2026</figcaption></figure>
+        <figure class="cell" id="ph-porto_2026-5" style="view-transition-name: p-porto-2026-5"><a href="/photos/porto_2026-5.jpg" data-full="/photos/porto_2026-5.jpg"><img src="/photos/thumbs/porto_2026-5.jpg" alt="Photo taken in Porto, 2026" loading="lazy" decoding="async"></a><figcaption>Porto, 2026</figcaption></figure>
+        <figure class="cell" id="ph-porto_2026-16" style="view-transition-name: p-porto-2026-16"><a href="/photos/porto_2026-16.jpg" data-full="/photos/porto_2026-16.jpg"><img src="/photos/thumbs/porto_2026-16.jpg" alt="Photo taken in Porto, 2026" loading="lazy" decoding="async"></a><figcaption>Porto, 2026</figcaption></figure>
+        <figure class="cell" id="ph-porto_2026-14" style="view-transition-name: p-porto-2026-14"><a href="/photos/porto_2026-14.jpg" data-full="/photos/porto_2026-14.jpg"><img src="/photos/thumbs/porto_2026-14.jpg" alt="Photo taken in Porto, 2026" loading="lazy" decoding="async"></a><figcaption>Porto, 2026</figcaption></figure>
+        <figure class="cell" id="ph-porto_2026-12" style="view-transition-name: p-porto-2026-12"><a href="/photos/porto_2026-12.jpg" data-full="/photos/porto_2026-12.jpg"><img src="/photos/thumbs/porto_2026-12.jpg" alt="Photo taken in Porto, 2026" loading="lazy" decoding="async"></a><figcaption>Porto, 2026</figcaption></figure>
+        <figure class="cell" id="ph-porto_2026-11" style="view-transition-name: p-porto-2026-11"><a href="/photos/porto_2026-11.jpg" data-full="/photos/porto_2026-11.jpg"><img src="/photos/thumbs/porto_2026-11.jpg" alt="Photo taken in Porto, 2026" loading="lazy" decoding="async"></a><figcaption>Porto, 2026</figcaption></figure>
+        <figure class="cell" id="ph-porto_2026-25" style="view-transition-name: p-porto-2026-25"><a href="/photos/porto_2026-25.jpg" data-full="/photos/porto_2026-25.jpg"><img src="/photos/thumbs/porto_2026-25.jpg" alt="Photo taken in Porto, 2026" loading="lazy" decoding="async"></a><figcaption>Porto, 2026</figcaption></figure>
+        <figure class="cell" id="ph-porto_2026-26" style="view-transition-name: p-porto-2026-26"><a href="/photos/porto_2026-26.jpg" data-full="/photos/porto_2026-26.jpg"><img src="/photos/thumbs/porto_2026-26.jpg" alt="Photo taken in Porto, 2026" loading="lazy" decoding="async"></a><figcaption>Porto, 2026</figcaption></figure>
+        <figure class="cell" id="ph-porto_2026-28" style="view-transition-name: p-porto-2026-28"><a href="/photos/porto_2026-28.jpg" data-full="/photos/porto_2026-28.jpg"><img src="/photos/thumbs/porto_2026-28.jpg" alt="Photo taken in Porto, 2026" loading="lazy" decoding="async"></a><figcaption>Porto, 2026</figcaption></figure>
+        <figure class="cell" id="ph-porto_2026-32" style="view-transition-name: p-porto-2026-32"><a href="/photos/porto_2026-32.jpg" data-full="/photos/porto_2026-32.jpg"><img src="/photos/thumbs/porto_2026-32.jpg" alt="Photo taken in Porto, 2026" loading="lazy" decoding="async"></a><figcaption>Porto, 2026</figcaption></figure>
+        <figure class="cell" id="ph-porto_2026-30" style="view-transition-name: p-porto-2026-30"><a href="/photos/porto_2026-30.jpg" data-full="/photos/porto_2026-30.jpg"><img src="/photos/thumbs/porto_2026-30.jpg" alt="Photo taken in Porto, 2026" loading="lazy" decoding="async"></a><figcaption>Porto, 2026</figcaption></figure>
       </div>
     </section>
 
-    <section class="place" id="azores" aria-labelledby="azores-h">
-      <h2 class="label" id="azores-h">Azores · 2025</h2>
+    <section class="place" id="azores" data-place="azores" data-name="Azores · 2025" aria-labelledby="azores-h">
+      <h2 class="label" id="azores-h"><a href="#azores">Azores · 2025</a></h2>
       <div class="sheet">
-        <a href="/photos/acores_2025-13.jpg" data-w="1600" data-h="1071" data-cap="Azores, 2025"><img src="/photos/thumbs/acores_2025-13.jpg" alt="Photo taken in Azores, 2025" loading="lazy" decoding="async"></a>
-        <a href="/photos/acores_2025-14.jpg" data-w="1071" data-h="1600" data-cap="Azores, 2025"><img src="/photos/thumbs/acores_2025-14.jpg" alt="Photo taken in Azores, 2025" loading="lazy" decoding="async"></a>
-        <a href="/photos/acores_2025-15.jpg" data-w="1071" data-h="1600" data-cap="Azores, 2025"><img src="/photos/thumbs/acores_2025-15.jpg" alt="Photo taken in Azores, 2025" loading="lazy" decoding="async"></a>
-        <a href="/photos/acores_2025-10.jpg" data-w="1071" data-h="1600" data-cap="Azores, 2025"><img src="/photos/thumbs/acores_2025-10.jpg" alt="Photo taken in Azores, 2025" loading="lazy" decoding="async"></a>
-        <a href="/photos/acores_2025-20.jpg" data-w="1600" data-h="1071" data-cap="Azores, 2025"><img src="/photos/thumbs/acores_2025-20.jpg" alt="Photo taken in Azores, 2025" loading="lazy" decoding="async"></a>
-        <a href="/photos/acores_2025-17.jpg" data-w="1600" data-h="1071" data-cap="Azores, 2025"><img src="/photos/thumbs/acores_2025-17.jpg" alt="Photo taken in Azores, 2025" loading="lazy" decoding="async"></a>
-        <a href="/photos/acores_2025-24.jpg" data-w="1600" data-h="1071" data-cap="Azores, 2025"><img src="/photos/thumbs/acores_2025-24.jpg" alt="Photo taken in Azores, 2025" loading="lazy" decoding="async"></a>
+        <figure class="cell" id="ph-acores_2025-13" style="view-transition-name: p-acores-2025-13"><a href="/photos/acores_2025-13.jpg" data-full="/photos/acores_2025-13.jpg"><img src="/photos/thumbs/acores_2025-13.jpg" alt="Photo taken in Azores, 2025" loading="lazy" decoding="async"></a><figcaption>Azores, 2025</figcaption></figure>
+        <figure class="cell" id="ph-acores_2025-14" style="view-transition-name: p-acores-2025-14"><a href="/photos/acores_2025-14.jpg" data-full="/photos/acores_2025-14.jpg"><img src="/photos/thumbs/acores_2025-14.jpg" alt="Photo taken in Azores, 2025" loading="lazy" decoding="async"></a><figcaption>Azores, 2025</figcaption></figure>
+        <figure class="cell" id="ph-acores_2025-15" style="view-transition-name: p-acores-2025-15"><a href="/photos/acores_2025-15.jpg" data-full="/photos/acores_2025-15.jpg"><img src="/photos/thumbs/acores_2025-15.jpg" alt="Photo taken in Azores, 2025" loading="lazy" decoding="async"></a><figcaption>Azores, 2025</figcaption></figure>
+        <figure class="cell" id="ph-acores_2025-10" style="view-transition-name: p-acores-2025-10"><a href="/photos/acores_2025-10.jpg" data-full="/photos/acores_2025-10.jpg"><img src="/photos/thumbs/acores_2025-10.jpg" alt="Photo taken in Azores, 2025" loading="lazy" decoding="async"></a><figcaption>Azores, 2025</figcaption></figure>
+        <figure class="cell" id="ph-acores_2025-20" style="view-transition-name: p-acores-2025-20"><a href="/photos/acores_2025-20.jpg" data-full="/photos/acores_2025-20.jpg"><img src="/photos/thumbs/acores_2025-20.jpg" alt="Photo taken in Azores, 2025" loading="lazy" decoding="async"></a><figcaption>Azores, 2025</figcaption></figure>
+        <figure class="cell" id="ph-acores_2025-17" style="view-transition-name: p-acores-2025-17"><a href="/photos/acores_2025-17.jpg" data-full="/photos/acores_2025-17.jpg"><img src="/photos/thumbs/acores_2025-17.jpg" alt="Photo taken in Azores, 2025" loading="lazy" decoding="async"></a><figcaption>Azores, 2025</figcaption></figure>
+        <figure class="cell" id="ph-acores_2025-24" style="view-transition-name: p-acores-2025-24"><a href="/photos/acores_2025-24.jpg" data-full="/photos/acores_2025-24.jpg"><img src="/photos/thumbs/acores_2025-24.jpg" alt="Photo taken in Azores, 2025" loading="lazy" decoding="async"></a><figcaption>Azores, 2025</figcaption></figure>
       </div>
     </section>
 
-    <section class="place" id="toulouse" aria-labelledby="toulouse-h">
-      <h2 class="label" id="toulouse-h">Toulouse · 2023</h2>
+    <section class="place" id="toulouse" data-place="toulouse" data-name="Toulouse · 2023" aria-labelledby="toulouse-h">
+      <h2 class="label" id="toulouse-h"><a href="#toulouse">Toulouse · 2023</a></h2>
       <div class="sheet">
-        <a href="/photos/toulouse_2023-8.jpg" data-w="1071" data-h="1600" data-cap="Toulouse, 2023"><img src="/photos/thumbs/toulouse_2023-8.jpg" alt="Photo taken in Toulouse, 2023" loading="lazy" decoding="async"></a>
-        <a href="/photos/toulouse_2023-12.jpg" data-w="1600" data-h="1071" data-cap="Toulouse, 2023"><img src="/photos/thumbs/toulouse_2023-12.jpg" alt="Photo taken in Toulouse, 2023" loading="lazy" decoding="async"></a>
-        <a href="/photos/toulouse_2023-10.jpg" data-w="1600" data-h="1071" data-cap="Toulouse, 2023"><img src="/photos/thumbs/toulouse_2023-10.jpg" alt="Photo taken in Toulouse, 2023" loading="lazy" decoding="async"></a>
-        <a href="/photos/toulouse_2023-17.jpg" data-w="1600" data-h="1071" data-cap="Toulouse, 2023"><img src="/photos/thumbs/toulouse_2023-17.jpg" alt="Photo taken in Toulouse, 2023" loading="lazy" decoding="async"></a>
-        <a href="/photos/toulouse_2023-18.jpg" data-w="1071" data-h="1600" data-cap="Toulouse, 2023"><img src="/photos/thumbs/toulouse_2023-18.jpg" alt="Photo taken in Toulouse, 2023" loading="lazy" decoding="async"></a>
-        <a href="/photos/toulouse_2023-21.jpg" data-w="1600" data-h="1071" data-cap="Toulouse, 2023"><img src="/photos/thumbs/toulouse_2023-21.jpg" alt="Photo taken in Toulouse, 2023" loading="lazy" decoding="async"></a>
-        <a href="/photos/toulouse_2023-22.jpg" data-w="1600" data-h="1071" data-cap="Toulouse, 2023"><img src="/photos/thumbs/toulouse_2023-22.jpg" alt="Photo taken in Toulouse, 2023" loading="lazy" decoding="async"></a>
-        <a href="/photos/toulouse_2023-23.jpg" data-w="1600" data-h="1071" data-cap="Toulouse, 2023"><img src="/photos/thumbs/toulouse_2023-23.jpg" alt="Photo taken in Toulouse, 2023" loading="lazy" decoding="async"></a>
-        <a href="/photos/toulouse_2023-24.jpg" data-w="1600" data-h="1071" data-cap="Toulouse, 2023"><img src="/photos/thumbs/toulouse_2023-24.jpg" alt="Photo taken in Toulouse, 2023" loading="lazy" decoding="async"></a>
-        <a href="/photos/toulouse_2023-29.jpg" data-w="1600" data-h="1071" data-cap="Toulouse, 2023"><img src="/photos/thumbs/toulouse_2023-29.jpg" alt="Photo taken in Toulouse, 2023" loading="lazy" decoding="async"></a>
-        <a href="/photos/toulouse_2023-26.jpg" data-w="1600" data-h="1071" data-cap="Toulouse, 2023"><img src="/photos/thumbs/toulouse_2023-26.jpg" alt="Photo taken in Toulouse, 2023" loading="lazy" decoding="async"></a>
+        <figure class="cell" id="ph-toulouse_2023-8" style="view-transition-name: p-toulouse-2023-8"><a href="/photos/toulouse_2023-8.jpg" data-full="/photos/toulouse_2023-8.jpg"><img src="/photos/thumbs/toulouse_2023-8.jpg" alt="Photo taken in Toulouse, 2023" loading="lazy" decoding="async"></a><figcaption>Toulouse, 2023</figcaption></figure>
+        <figure class="cell" id="ph-toulouse_2023-12" style="view-transition-name: p-toulouse-2023-12"><a href="/photos/toulouse_2023-12.jpg" data-full="/photos/toulouse_2023-12.jpg"><img src="/photos/thumbs/toulouse_2023-12.jpg" alt="Photo taken in Toulouse, 2023" loading="lazy" decoding="async"></a><figcaption>Toulouse, 2023</figcaption></figure>
+        <figure class="cell" id="ph-toulouse_2023-10" style="view-transition-name: p-toulouse-2023-10"><a href="/photos/toulouse_2023-10.jpg" data-full="/photos/toulouse_2023-10.jpg"><img src="/photos/thumbs/toulouse_2023-10.jpg" alt="Photo taken in Toulouse, 2023" loading="lazy" decoding="async"></a><figcaption>Toulouse, 2023</figcaption></figure>
+        <figure class="cell" id="ph-toulouse_2023-17" style="view-transition-name: p-toulouse-2023-17"><a href="/photos/toulouse_2023-17.jpg" data-full="/photos/toulouse_2023-17.jpg"><img src="/photos/thumbs/toulouse_2023-17.jpg" alt="Photo taken in Toulouse, 2023" loading="lazy" decoding="async"></a><figcaption>Toulouse, 2023</figcaption></figure>
+        <figure class="cell" id="ph-toulouse_2023-18" style="view-transition-name: p-toulouse-2023-18"><a href="/photos/toulouse_2023-18.jpg" data-full="/photos/toulouse_2023-18.jpg"><img src="/photos/thumbs/toulouse_2023-18.jpg" alt="Photo taken in Toulouse, 2023" loading="lazy" decoding="async"></a><figcaption>Toulouse, 2023</figcaption></figure>
+        <figure class="cell" id="ph-toulouse_2023-21" style="view-transition-name: p-toulouse-2023-21"><a href="/photos/toulouse_2023-21.jpg" data-full="/photos/toulouse_2023-21.jpg"><img src="/photos/thumbs/toulouse_2023-21.jpg" alt="Photo taken in Toulouse, 2023" loading="lazy" decoding="async"></a><figcaption>Toulouse, 2023</figcaption></figure>
+        <figure class="cell" id="ph-toulouse_2023-22" style="view-transition-name: p-toulouse-2023-22"><a href="/photos/toulouse_2023-22.jpg" data-full="/photos/toulouse_2023-22.jpg"><img src="/photos/thumbs/toulouse_2023-22.jpg" alt="Photo taken in Toulouse, 2023" loading="lazy" decoding="async"></a><figcaption>Toulouse, 2023</figcaption></figure>
+        <figure class="cell" id="ph-toulouse_2023-23" style="view-transition-name: p-toulouse-2023-23"><a href="/photos/toulouse_2023-23.jpg" data-full="/photos/toulouse_2023-23.jpg"><img src="/photos/thumbs/toulouse_2023-23.jpg" alt="Photo taken in Toulouse, 2023" loading="lazy" decoding="async"></a><figcaption>Toulouse, 2023</figcaption></figure>
+        <figure class="cell" id="ph-toulouse_2023-24" style="view-transition-name: p-toulouse-2023-24"><a href="/photos/toulouse_2023-24.jpg" data-full="/photos/toulouse_2023-24.jpg"><img src="/photos/thumbs/toulouse_2023-24.jpg" alt="Photo taken in Toulouse, 2023" loading="lazy" decoding="async"></a><figcaption>Toulouse, 2023</figcaption></figure>
+        <figure class="cell" id="ph-toulouse_2023-29" style="view-transition-name: p-toulouse-2023-29"><a href="/photos/toulouse_2023-29.jpg" data-full="/photos/toulouse_2023-29.jpg"><img src="/photos/thumbs/toulouse_2023-29.jpg" alt="Photo taken in Toulouse, 2023" loading="lazy" decoding="async"></a><figcaption>Toulouse, 2023</figcaption></figure>
+        <figure class="cell" id="ph-toulouse_2023-26" style="view-transition-name: p-toulouse-2023-26"><a href="/photos/toulouse_2023-26.jpg" data-full="/photos/toulouse_2023-26.jpg"><img src="/photos/thumbs/toulouse_2023-26.jpg" alt="Photo taken in Toulouse, 2023" loading="lazy" decoding="async"></a><figcaption>Toulouse, 2023</figcaption></figure>
       </div>
     </section>
 
-    <section class="place" id="lisbon" aria-labelledby="lisbon-h">
-      <h2 class="label" id="lisbon-h">Lisbon area · 2023</h2>
+    <section class="place" id="lisbon" data-place="lisbon" data-name="Lisbon area · 2023" aria-labelledby="lisbon-h">
+      <h2 class="label" id="lisbon-h"><a href="#lisbon">Lisbon area · 2023</a></h2>
       <div class="sheet">
-        <a href="/photos/benfica38-12.jpg" data-w="1280" data-h="1600" data-cap="Estádio da Luz, Lisbon, 2023"><img src="/photos/thumbs/benfica38-12.jpg" alt="Photo taken in Estádio da Luz, Lisbon, 2023" loading="lazy" decoding="async"></a>
-        <a href="/photos/benfica38-18.jpg" data-w="1280" data-h="1600" data-cap="Estádio da Luz, Lisbon, 2023"><img src="/photos/thumbs/benfica38-18.jpg" alt="Photo taken in Estádio da Luz, Lisbon, 2023" loading="lazy" decoding="async"></a>
-        <a href="/photos/bw-5.jpg" data-w="1600" data-h="1074" data-cap="Sete Rios, Lisbon, 2023"><img src="/photos/thumbs/bw-5.jpg" alt="Photo taken in Sete Rios, Lisbon, 2023" loading="lazy" decoding="async"></a>
-        <a href="/photos/bw-7.jpg" data-w="1600" data-h="1146" data-cap="Sete Rios, Lisbon, 2023"><img src="/photos/thumbs/bw-7.jpg" alt="Photo taken in Sete Rios, Lisbon, 2023" loading="lazy" decoding="async"></a>
-        <a href="/photos/extras-24.jpg" data-w="1146" data-h="1600" data-cap="Aroeira, 2023"><img src="/photos/thumbs/extras-24.jpg" alt="Photo taken in Aroeira, 2023" loading="lazy" decoding="async"></a>
-        <a href="/photos/extras-33.jpg" data-w="1600" data-h="1146" data-cap="Costa da Caparica, 2023"><img src="/photos/thumbs/extras-33.jpg" alt="Photo taken in Costa da Caparica, 2023" loading="lazy" decoding="async"></a>
+        <figure class="cell" id="ph-benfica38-12" style="view-transition-name: p-benfica38-12"><a href="/photos/benfica38-12.jpg" data-full="/photos/benfica38-12.jpg"><img src="/photos/thumbs/benfica38-12.jpg" alt="Photo taken in Estádio da Luz, Lisbon, 2023" loading="lazy" decoding="async"></a><figcaption>Estádio da Luz, Lisbon, 2023</figcaption></figure>
+        <figure class="cell" id="ph-benfica38-18" style="view-transition-name: p-benfica38-18"><a href="/photos/benfica38-18.jpg" data-full="/photos/benfica38-18.jpg"><img src="/photos/thumbs/benfica38-18.jpg" alt="Photo taken in Estádio da Luz, Lisbon, 2023" loading="lazy" decoding="async"></a><figcaption>Estádio da Luz, Lisbon, 2023</figcaption></figure>
+        <figure class="cell" id="ph-bw-5" style="view-transition-name: p-bw-5"><a href="/photos/bw-5.jpg" data-full="/photos/bw-5.jpg"><img src="/photos/thumbs/bw-5.jpg" alt="Photo taken in Sete Rios, Lisbon, 2023" loading="lazy" decoding="async"></a><figcaption>Sete Rios, Lisbon, 2023</figcaption></figure>
+        <figure class="cell" id="ph-bw-7" style="view-transition-name: p-bw-7"><a href="/photos/bw-7.jpg" data-full="/photos/bw-7.jpg"><img src="/photos/thumbs/bw-7.jpg" alt="Photo taken in Sete Rios, Lisbon, 2023" loading="lazy" decoding="async"></a><figcaption>Sete Rios, Lisbon, 2023</figcaption></figure>
+        <figure class="cell" id="ph-extras-24" style="view-transition-name: p-extras-24"><a href="/photos/extras-24.jpg" data-full="/photos/extras-24.jpg"><img src="/photos/thumbs/extras-24.jpg" alt="Photo taken in Aroeira, 2023" loading="lazy" decoding="async"></a><figcaption>Aroeira, 2023</figcaption></figure>
+        <figure class="cell" id="ph-extras-33" style="view-transition-name: p-extras-33"><a href="/photos/extras-33.jpg" data-full="/photos/extras-33.jpg"><img src="/photos/thumbs/extras-33.jpg" alt="Photo taken in Costa da Caparica, 2023" loading="lazy" decoding="async"></a><figcaption>Costa da Caparica, 2023</figcaption></figure>
       </div>
     </section>
   </main>
 
-  <dialog class="viewer" aria-label="Photo viewer">
-    <figure>
-      <img alt="">
-      <figcaption><span class="v-cap"></span><span class="v-nav"><button type="button" class="v-prev" aria-label="Previous photo">&#8249;</button><span class="v-n"></span><button type="button" class="v-next" aria-label="Next photo">&#8250;</button></span></figcaption>
-    </figure>
-    <button type="button" class="v-close" aria-label="Close">&times;</button>
-  </dialog>
   <script>
   (function () {
-    var links = [].slice.call(document.querySelectorAll('.sheet a'));
-    var dlg = document.querySelector('.viewer');
-    if (!dlg || !dlg.showModal) return;
-    var img = dlg.querySelector('img'), cap = dlg.querySelector('.v-cap'), num = dlg.querySelector('.v-n');
-    var i = 0, sx = null;
-    function show(n) {
-      i = (n + links.length) % links.length;
-      var a = links[i];
-      img.src = a.getAttribute('href'); img.width = a.dataset.w; img.height = a.dataset.h;
-      img.alt = a.querySelector('img').alt;
-      cap.textContent = a.dataset.cap;
-      num.textContent = (i + 1) + ' / ' + links.length;
+    var root = document.querySelector('.photos');
+    var tools = root.querySelector('.ptools');
+    var places = [].slice.call(root.querySelectorAll('.place'));
+    var MAX = 4, level = 1, focus = null, busy = false;
+    tools.hidden = false;
+    if (matchMedia('(pointer: coarse)').matches) tools.querySelector('.zoom-hint').textContent = 'Pinch to zoom';
+
+    function render() {
+      root.dataset.level = level;
+      if (focus) root.dataset.focus = focus; else delete root.dataset.focus;
+      places.forEach(function (p) { p.classList.toggle('on', p.id === focus); });
+      tools.querySelector('.crumb-here').textContent = focus ? document.getElementById(focus).dataset.name : '';
+      if (level >= 3) {
+        (focus ? [document.getElementById(focus)] : places).forEach(function (p) {
+          [].forEach.call(p.querySelectorAll('a[data-full]'), function (a) {
+            var img = a.querySelector('img');
+            if (img.getAttribute('src') !== a.dataset.full) img.src = a.dataset.full;
+          });
+        });
+      }
     }
-    links.forEach(function (a, n) {
-      a.addEventListener('click', function (e) { e.preventDefault(); show(n); dlg.showModal(); });
+    function go(nl, nf, anchor) {
+      if (busy || (nl === level && nf === focus)) return;
+      busy = true;
+      setTimeout(function () { busy = false; }, 420);
+      var apply = function () {
+        var changed = nf !== focus;
+        level = nl; focus = nf;
+        render();
+        var el = anchor && document.getElementById(anchor);
+        if (el) el.scrollIntoView({ block: 'start' });
+        else if (changed && focus) document.getElementById(focus).scrollIntoView({ block: 'start' });
+      };
+      if (document.startViewTransition && !matchMedia('(prefers-reduced-motion: reduce)').matches) document.startViewTransition(apply);
+      else apply();
+    }
+    function step(dir, pid, key) {
+      var a = key ? 'ph-' + key : null;
+      if (dir > 0) {
+        if (!focus) {
+          if (level === 0) return go(1, null, pid);
+          return go(2, pid || places[0].id, a);
+        }
+        if (level < MAX) go(level + 1, focus, a);
+      } else {
+        if (focus) {
+          if (level > 2) return go(level - 1, focus, a);
+          return go(1, null, focus);
+        }
+        if (level > 0) go(0, null, pid);
+      }
+    }
+    function hit(el) {
+      el = el && el.closest ? el : null;
+      var p = el && el.closest('.place'), c = el && el.closest('.cell');
+      return { pid: p ? p.id : null, key: c ? c.id.slice(3) : null };
+    }
+
+    tools.addEventListener('click', function (e) {
+      var b = e.target.closest('button');
+      if (!b) return;
+      if (b.classList.contains('crumb-all')) return go(1, null, focus);
+      if (b.dataset.z) step(+b.dataset.z, focus, null);
     });
-    dlg.querySelector('.v-prev').onclick = function () { show(i - 1); };
-    dlg.querySelector('.v-next').onclick = function () { show(i + 1); };
-    dlg.querySelector('.v-close').onclick = function () { dlg.close(); };
-    dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
-    dlg.addEventListener('keydown', function (e) {
-      if (e.key === 'ArrowLeft') show(i - 1);
-      if (e.key === 'ArrowRight') show(i + 1);
+    root.addEventListener('click', function (e) {
+      var t = e.target.closest('.place h2 a');
+      if (t) { e.preventDefault(); return go(2, t.closest('.place').id, null); }
+      var c = e.target.closest('.cell a');
+      if (!c) return;
+      e.preventDefault();
+      var h = hit(c);
+      if (!focus) go(2, h.pid, 'ph-' + h.key);
+      else if (level < MAX) go(MAX, focus, 'ph-' + h.key);
     });
-    img.addEventListener('pointerdown', function (e) { sx = e.clientX; });
-    img.addEventListener('pointerup', function (e) {
-      if (sx === null) return;
-      var d = e.clientX - sx; sx = null;
-      if (Math.abs(d) > 40) show(d < 0 ? i + 1 : i - 1);
+    document.addEventListener('keydown', function (e) {
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
+      if (e.key === 'Escape' || e.key === '-') step(-1, focus, null);
+      if (e.key === '+' || e.key === '=') step(1, focus, null);
     });
-    dlg.addEventListener('close', function () { img.removeAttribute('src'); });
+    var acc = 0;
+    window.addEventListener('wheel', function (e) {
+      if (!e.ctrlKey) return;
+      e.preventDefault();
+      acc += e.deltaY;
+      if (Math.abs(acc) < 40) return;
+      var h = hit(e.target);
+      step(acc < 0 ? 1 : -1, h.pid || focus, h.key);
+      acc = 0;
+    }, { passive: false });
+    var pinch = null;
+    root.addEventListener('touchstart', function (e) {
+      if (e.touches.length !== 2) return;
+      var a = e.touches[0], b = e.touches[1];
+      pinch = { d: Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY), h: hit(document.elementFromPoint((a.clientX + b.clientX) / 2, (a.clientY + b.clientY) / 2)) };
+    }, { passive: true });
+    root.addEventListener('touchmove', function (e) {
+      if (!pinch || e.touches.length !== 2) return;
+      var a = e.touches[0], b = e.touches[1];
+      var r = Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY) / pinch.d;
+      if (r > 1.3 || r < 0.77) { step(r > 1 ? 1 : -1, pinch.h.pid || focus, pinch.h.key); pinch.d *= r; }
+    }, { passive: true });
+    root.addEventListener('touchend', function () { pinch = null; });
+    render();
   })();
   </script>
 
