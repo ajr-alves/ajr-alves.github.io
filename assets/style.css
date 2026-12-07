@@ -150,6 +150,24 @@ a.row:hover .row-title { text-decoration: underline; text-decoration-thickness: 
 .facts .row-meta { padding-top: 0; }
 .facts .row-body { font-size: 16px; line-height: 1.55; }
 
+.map { margin: 0 auto 64px; width: 100%; max-width: 460px; }
+.map svg { display: block; width: 100%; height: auto; overflow: hidden; }
+.map .land { fill: var(--chip); stroke: var(--line); stroke-width: 1; stroke-linejoin: round; }
+.map .inset { fill: none; stroke: var(--line); stroke-dasharray: 3 4; }
+.map .dot circle { fill: var(--link); stroke: var(--bg); stroke-width: 2; }
+.map .dot text { fill: var(--text); font-size: 14px; font-weight: 500; }
+.map .dot:hover { opacity: 1; }
+.map .dot:hover text { text-decoration: underline; }
+.map .dot:focus-visible { outline: none; }
+.map .dot:focus-visible circle { stroke: var(--text); }
+.place { margin-bottom: 64px; scroll-margin-top: 24px; }
+.shots { columns: 2 240px; column-gap: 16px; }
+.shots figure { margin: 0 0 16px; break-inside: avoid; }
+.shots a { display: block; }
+.shots a:hover { opacity: 0.9; }
+.shots img { display: block; width: 100%; height: auto; background: var(--chip); }
+.shots figcaption { padding-top: 6px; font-size: 13px; color: var(--muted); }
+
 footer.site { margin-top: 96px; padding-top: 24px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; }
 
 @media (max-width: 640px) {
@@ -163,6 +181,7 @@ footer.site { margin-top: 96px; padding-top: 24px; border-top: 1px solid var(--l
   main { gap: 56px; }
   .side { gap: 20px; }
   .side nav { flex-direction: row; flex-wrap: wrap; gap: 0 24px; }
+  .map .dot text { font-size: 18px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
