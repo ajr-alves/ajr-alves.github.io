@@ -150,10 +150,17 @@ a.row:hover .row-title { text-decoration: underline; text-decoration-thickness: 
 .facts .row-meta { padding-top: 0; }
 .facts .row-body { font-size: 16px; line-height: 1.55; }
 
-.map { margin: 0 auto 64px; width: 100%; max-width: 460px; }
-.map svg { display: block; width: 100%; height: auto; overflow: hidden; }
-.map .land { fill: var(--chip); stroke: var(--line); stroke-width: 1; stroke-linejoin: round; }
-.map .inset { fill: none; stroke: var(--line); stroke-dasharray: 3 4; }
+.map { position: relative; margin: 0 0 64px; height: 440px; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+.map svg { display: block; width: 100%; height: 100%; cursor: grab; touch-action: none; user-select: none; -webkit-user-select: none; }
+.map.drag svg { cursor: grabbing; }
+.map .land { fill: var(--chip); stroke: var(--line); stroke-width: 1; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+.map.far .dot text { display: none; }
+.map-ctrl { position: absolute; right: 12px; top: 12px; display: flex; flex-direction: column; gap: 6px; }
+.map-ctrl button {
+  width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 50%;
+  background: var(--bg); color: var(--text); font: inherit; font-size: 18px; line-height: 1; cursor: pointer;
+  display: inline-flex; align-items: center; justify-content: center;
+}
 .map .dot circle { fill: var(--link); stroke: var(--bg); stroke-width: 2; }
 .map .dot text { fill: var(--text); font-size: 14px; font-weight: 500; }
 .map .dot:hover { opacity: 1; }
@@ -181,7 +188,7 @@ footer.site { margin-top: 96px; padding-top: 24px; border-top: 1px solid var(--l
   main { gap: 56px; }
   .side { gap: 20px; }
   .side nav { flex-direction: row; flex-wrap: wrap; gap: 0 24px; }
-  .map .dot text { font-size: 18px; }
+  .map { height: 340px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
